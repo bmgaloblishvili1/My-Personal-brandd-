@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Branding | Erasmus Virtual Voyage</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header class="topbar">
+        <div class="brand-mark">
+            <span class="monogram">PB</span>
+            <div class="brand-meta">
+                <strong>Personal Brand</strong>
+                <span>Erasmus Virtual Voyage</span>
+            </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+            <button class="nav-link active" data-page="overview">Overview</button>
+            <button class="nav-link" data-page="shield">My Shield</button>
+            <button class="nav-link" data-page="attributes">How Others See Me</button>
+            <button class="nav-link" data-page="path">Professional Path</button>
+            <button class="nav-link" data-page="roadmap">Career Roadmap</button>
+            <button class="nav-link" data-page="voyage">Virtual Voyage</button>
+        </nav>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Main Content Area (Multi-page View) -->
+    <main class="main-container">
+
+        <!-- PAGE 1: OVERVIEW -->
+        <section id="overview" class="page active">
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <span class="eyebrow">ACADEMIC & PROFESSIONAL IDENTITY · 2026</span>
+                    <h1>Strategic Communication,<br><em>Thoughtfully</em> Designed.</h1>
+                    <p class="lead">
+                        An academic personal branding portfolio crafted for the <strong>Erasmus Virtual Voyage</strong> program—exploring my core values, analytical mindset, visual communication skills, and long-term trajectory in Public Relations.
+                    </p>
+                    <div class="cta-group">
+                        <button class="btn-solid" data-goto="shield">Explore My Shield</button>
+                        <button class="btn-outline" data-goto="roadmap">View Career Roadmap</button>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="editorial-card">
+                        <div class="card-top">
+                            <span>BRAND STATEMENT</span>
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <blockquote>
+                            “I bridge cultural insight, analytical thinking, and visual storytelling to build credible, human-centered communication strategies.”
+                        </blockquote>
+                        <div class="card-footer">
+                            <div>
+                                <small>Discipline</small>
+                                <strong>Public Relations & Digital Media</strong>
+                            </div>
+                            <div>
+                                <small>Institution</small>
+                                <strong>Caucasus University</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="index-strip">
+                <div class="index-item" data-goto="shield">
+                    <span>01</span>
+                    <h3>My Shield</h3>
+                    <p>Values, traits, passions & vision</p>
+                </div>
+                <div class="index-item" data-goto="attributes">
+                    <span>02</span>
+                    <h3>How Others See Me</h3>
+                    <p>Academic & behavioral descriptors</p>
+                </div>
+                <div class="index-item" data-goto="path">
+                    <span>03</span>
+                    <h3>Professional Path</h3>
+                    <p>Focus areas & PR competencies</p>
+                </div>
+                <div class="index-item" data-goto="roadmap">
+                    <span>04</span>
+                    <h3>Career Roadmap</h3>
+                    <p>Structured 5-year progression</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: MY SHIELD -->
+        <section id="shield" class="page">
+            <div class="page-header">
+                <span class="eyebrow">01 / IDENTITY ARCHITECTURE</span>
+                <h2>My Personal Shield</h2>
+                <p>Four foundational pillars defining my character, academic approach, and long-term direction. Select any quadrant to inspect in detail.</p>
+            </div>
+
+            <div class="shield-layout">
+                <div class="shield-matrix">
+                    <div class="shield-quadrant active" data-quad="values">
+                        <div class="quad-index">I</div>
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        <h3>My Values</h3>
+                        <p>Integrity, Empathy & Credibility</p>
+                    </div>
+                    <div class="shield-quadrant" data-quad="traits">
+                        <div class="quad-index">II</div>
+                        <i class="fa-solid fa-chess-knight"></i>
+                        <h3>My Traits</h3>
+                        <p>Composed, Analytical & Adaptive</p>
+                    </div>
+                    <div class="shield-quadrant" data-quad="passions">
+                        <div class="quad-index">III</div>
+                        <i class="fa-solid fa-feather-pointed"></i>
+                        <h3>My Passions</h3>
+                        <p>Visual Narrative, Culture & Fashion</p>
+                    </div>
+                    <div class="shield-quadrant" data-quad="vision">
+                        <div class="quad-index">IV</div>
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>My Vision</h3>
+                        <p>Cross-Cultural Strategic PR</p>
+                    </div>
+                </div>
+
+                <div class="shield-panel" id="shieldPanel">
+                    <span class="panel-label" id="quadLabel">QUADRANT I · CORE VALUES</span>
+                    <h3 id="quadTitle">My Values</h3>
+                    <p id="quadDesc">
+                        Communication loses its power without trust. My academic and professional ethics are anchored in intellectual honesty, fact-based verification, and respectful dialogue across diverse viewpoints.
+                    </p>
+                    <ul class="quad-list" id="quadList">
+                        <li>Intellectual honesty and information verification</li>
+                        <li>Empathy and constructive conflict resolution</li>
+                        <li>Accountability in collaborative environments</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: HOW OTHERS SEE ME (ACADEMIC ADJECTIVES) -->
+        <section id="attributes" class="page">
+            <div class="page-header">
+                <span class="eyebrow">02 / EXTERNAL PERCEPTION</span>
+                <h2>How Others See Me</h2>
+                <p>Core academic, interpersonal, and professional adjectives that characterize my presence in teams and coursework.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Attributes</button>
+                <button class="filter-btn" data-filter="analytical">Analytical</button>
+                <button class="filter-btn" data-filter="interpersonal">Interpersonal</button>
+                <button class="filter-btn" data-filter="creative">Creative</button>
+            </div>
+
+            <div class="adjectives-grid" id="adjectivesGrid">
+                <div class="adj-card" data-category="interpersonal">
+                    <span class="adj-cat">Interpersonal</span>
+                    <h3>Composed</h3>
+                    <p>Maintains emotional clarity and measured judgment during high-pressure deadlines or group disagreements.</p>
+                </div>
+                <div class="adj-card" data-category="analytical">
+                    <span class="adj-cat">Analytical</span>
+                    <h3>Observant</h3>
+                    <p>Identifies subtle patterns in audience behavior, visual framing, and public discourse.</p>
+                </div>
+                <div class="adj-card" data-category="creative">
+                    <span class="adj-cat">Creative</span>
+                    <h3>Aesthetically Driven</h3>
+                    <p>Translates complex data and abstract concepts into cohesive, editorial visual narratives.</p>
+                </div>
+                <div class="adj-card" data-category="interpersonal">
+                    <span class="adj-cat">Interpersonal</span>
+                    <h3>Diplomatic</h3>
+                    <p>Balances assertiveness with active listening to align differing perspectives toward shared objectives.</p>
+                </div>
+                <div class="adj-card" data-category="analytical">
+                    <span class="adj-cat">Analytical</span>
+                    <h3>Methodical</h3>
+                    <p>Approaches unfamiliar tools—from data visualization to web code—through structured, step-by-step execution.</p>
+                </div>
+                <div class="adj-card" data-category="creative">
+                    <span class="adj-cat">Creative</span>
+                    <h3>Curious</h3>
+                    <p>Continuously connects insights from sociology, contemporary culture, media, and visual arts.</p>
+                </div>
+                <div class="adj-card" data-category="interpersonal">
+                    <span class="adj-cat">Interpersonal</span>
+                    <h3>Dependable</h3>
+                    <p>Follows through on commitments with consistency, clarity, and respect for collective standards.</p>
+                </div>
+                <div class="adj-card" data-category="analytical">
+                    <span class="adj-cat">Analytical</span>
+                    <h3>Reflective</h3>
+                    <p>Evaluates personal strengths and growth areas candidly to refine communication effectiveness.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: THE PROFESSIONAL PATH I WANT -->
+        <section id="path" class="page">
+            <div class="page-header">
+                <span class="eyebrow">03 / CAREER ALIGNMENT</span>
+                <h2>The Professional Path I Want</h2>
+                <p>Target domains where strategic reputation management intersects with digital storytelling and cultural industries.</p>
+            </div>
+
+            <div class="path-columns">
+                <div class="path-card">
+                    <span class="path-num">01</span>
+                    <h3>Digital & Multimedia PR</h3>
+                    <p>Designing integrated digital campaigns, interactive brand narratives, and data-backed media strategies tailored for modern platforms.</p>
+                    <div class="skill-tags">
+                        <span>Digital Storytelling</span>
+                        <span>Data Visualization</span>
+                        <span>Content Architecture</span>
+                    </div>
+                </div>
+                <div class="path-card">
+                    <span class="path-num">02</span>
+                    <h3>Fashion & Cultural Communications</h3>
+                    <p>Positioning fashion houses and creative brands through editorial identity, cultural relevance, and strategic public engagement.</p>
+                    <div class="skill-tags">
+                        <span>Brand Positioning</span>
+                        <span>Visual Direction</span>
+                        <span>Cultural Research</span>
+                    </div>
+                </div>
+                <div class="path-card">
+                    <span class="path-num">03</span>
+                    <h3>Crisis & Reputation Strategy</h3>
+                    <p>Applying structured frameworks such as Coombs' Situational Crisis Communication Theory to safeguard institutional trust.</p>
+                    <div class="skill-tags">
+                        <span>SCCT Frameworks</span>
+                        <span>Media Literacy</span>
+                        <span>Risk Analysis</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="toolkit-box">
+                <h3>Core Academic & Technical Toolkit</h3>
+                <div class="toolkit-grid">
+                    <div><strong>Research & Analysis</strong><span>Google Sheets, Pivot Tables, Data Journalism</span></div>
+                    <div><strong>Visualization</strong><span>Flourish Studio, Editorial Layouts</span></div>
+                    <div><strong>Web & Digital</strong><span>HTML5, CSS3, Interactive Presentation</span></div>
+                    <div><strong>Communication</strong><span>Crisis PR, Fact-Checking, Cross-Cultural Dialogue</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: CAREER ROADMAP -->
+        <section id="roadmap" class="page">
+            <div class="page-header">
+                <span class="eyebrow">04 / STRATEGIC TRAJECTORY</span>
+                <h2>Career Roadmap</h2>
+                <p>A phased progression from undergraduate foundation to senior strategic leadership.</p>
+            </div>
+
+            <div class="roadmap-list">
+                <div class="roadmap-node">
+                    <div class="node-meta">
+                        <span class="node-phase">Phase 01</span>
+                        <strong>2026</strong>
+                    </div>
+                    <div class="node-body">
+                        <h3>Academic & Creative Foundation</h3>
+                        <p>Advancing coursework in Public Relations, Digital Storytelling, and Crisis Communication at Caucasus University while building a portfolio of data-driven and web-based projects.</p>
+                    </div>
+                </div>
+                <div class="roadmap-node">
+                    <div class="node-meta">
+                        <span class="node-phase">Phase 02</span>
+                        <strong>2026 – 2027</strong>
+                    </div>
+                    <div class="node-body">
+                        <h3>Erasmus Virtual Voyage & Global Exchange</h3>
+                        <p>Engaging in international collaboration, strengthening spoken academic English, and exchanging strategic communication methodologies with peers across borders.</p>
+                    </div>
+                </div>
+                <div class="roadmap-node">
+                    <div class="node-meta">
+                        <span class="node-phase">Phase 03</span>
+                        <strong>2028 – 2029</strong>
+                    </div>
+                    <div class="node-body">
+                        <h3>PR & Communications Specialist</h3>
+                        <p>Contributing to a multidisciplinary PR agency or corporate communications department—leading digital narratives, stakeholder outreach, and campaign evaluation.</p>
+                    </div>
+                </div>
+                <div class="roadmap-node">
+                    <div class="node-meta">
+                        <span class="node-phase">Phase 04</span>
+                        <strong>2031+</strong>
+                    </div>
+                    <div class="node-body">
+                        <h3>Senior Strategist in Fashion & Brand PR</h3>
+                        <p>Shaping global brand identity and long-term reputation strategy for a leading organization within the fashion and creative industries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: ERASMUS VIRTUAL VOYAGE -->
+        <section id="voyage" class="page">
+            <div class="voyage-hero">
+                <span class="eyebrow light">05 / PROGRAM ALIGNMENT</span>
+                <h2>Erasmus Virtual Voyage:<br>Bridging Perspectives</h2>
+                <p>
+                    Participating in <strong>Erasmus Virtual Voyage</strong> represents a deliberate step toward international academic maturity. It allows me to test my communication strategies within a multicultural setting, refine my English fluency, and collaborate on ideas that transcend local boundaries.
+                </p>
+                <div class="voyage-pillars">
+                    <div class="vp-item">
+                        <strong>01. Intercultural Fluency</strong>
+                        <span>Navigating diverse communication norms with empathy and precision.</span>
+                    </div>
+                    <div class="vp-item">
+                        <strong>02. Academic Rigor</strong>
+                        <span>Connecting theoretical PR frameworks with contemporary digital challenges.</span>
+                    </div>
+                    <div class="vp-item">
+                        <strong>03. Collaborative Growth</strong>
+                        <span>Bringing composed leadership and visual creativity to international teams.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>Personal Branding Dossier · Erasmus Virtual Voyage</span>
+        <span>2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
